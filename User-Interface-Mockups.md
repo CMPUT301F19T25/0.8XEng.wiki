@@ -22,13 +22,30 @@ Geolocation and Maps:
 * US 06.01.01: Button which takes the user to a location setting screen to attach a location to a mood event. 
 ### Add Friends Screen
 ![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/8.png)
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/3.png)
 <br/>
 Mood Following and Sharing:
 * US 05.01.01 - Allows users to search other users through the search bar which will display other user users with similar names
 * US 05.02.01 - Allows users to accept friend requests so other users can follow mood events
 ### Map Screen
 ![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/5.png)
-Geolocation and Maps:
-* US 06.02.01 - allows users to see all of their mood events from their history  laid out in a map
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/25.png)
+<br/>
+Geolocation and Maps
+* US 06.02.01 - Allows users to see all of their mood events from their history  laid out in a map
 * US 06.03.01 - Simply press a button to see the username of the mood event that its associated with
+History Screen:
+Mood History:
+* US 04.01.01 - Display mood history and allows users to sort and filter as they please using our filtering feature.
+* US 04.02.01 - Display mood history and allows users to sort and filter as they please using our filtering feature.
+
+### History Screen:
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/14.png)
+<br/>
+Mood History:
+* US 04.01.01 - Display mood history and allows users to sort and filter as they please using our filtering feature.
+* US 04.02.01 - Display mood history and allows users to sort and filter as they please using our filtering feature.
+Mood Following and Sharing:
+* US 05.03.01 - A toggle will allow users to view mood histories of other users in their history view.
+
 
