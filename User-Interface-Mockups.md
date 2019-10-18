@@ -8,6 +8,7 @@ Profile:
 ### New Emotion and Edit Emotion Screen
 ![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/11.png)
 ![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/7.png)
+<br/>
 Moods:
 * US 01.01.01 - Allows users add mood events with the date, time, situation and reason
 * US 01.02.01 - Allows users to pick an emotion and it will display the emotions emoticon. 
@@ -19,8 +20,15 @@ Moods:
 * US 02.03.01 - Drop down menu allows user to specify the social situation for a mood event to be one of alone, with another person etc.
 Geolocation and Maps:
 * US 06.01.01: Button which takes the user to a location setting screen to attach a location to a mood event. 
-### Add Friends Screen:
+### Add Friends Screen
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/8.png)
+<br/>
 Mood Following and Sharing:
 * US 05.01.01 - Allows users to search other users through the search bar which will display other user users with similar names
 * US 05.02.01 - Allows users to accept friend requests so other users can follow mood events
+### Map Screen
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/5.png)
+Geolocation and Maps:
+* US 06.02.01 - allows users to see all of their mood events from their history  laid out in a map
+* US 06.03.01 - Simply press a button to see the username of the mood event that its associated with
 
