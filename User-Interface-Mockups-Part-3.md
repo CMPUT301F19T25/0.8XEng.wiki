@@ -1,7 +1,15 @@
+### Current state of mockups
+
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/newMockUps/mockups/newMockups/1.png)
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/newMockUps/mockups/newMockups/2.png)
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/newMockUps/mockups/newMockups/3.png)
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/newMockUps/mockups/newMockups/4.png)
+
+
+### Target mockups
 ### Login and Account Creation Screens
 
 ![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/10.png)
-![](https://www.dropbox.com/s/capofjqnrp31mp2/screenshot1.png)
 <br/>
 Depending on if the user has made an account or not they will be prompted with the create account screen or login screen.
 <br/>
