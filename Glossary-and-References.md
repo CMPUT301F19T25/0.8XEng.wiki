@@ -26,6 +26,8 @@
 
 * **[Figma](https://figma.com )** - A tool which helped us design our layouts and UI mockups 
 
+* **[Espresso](https://developer.android.com/training/testing/espresso)** - Used for the UI tests 
+
 ## Related or Competing Products
 * **Daylio** - Free Diary, Journal and mood tracker. Over 5 million downloads on the Google Play store. 4.7 Rating on Google Play and 4.8 Rating on iOS. Received Editor’s pick on the play store. Great UI, feature rich and very easy to use.
 
