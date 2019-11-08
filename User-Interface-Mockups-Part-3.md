@@ -1,6 +1,7 @@
 ### Login and Account Creation Screens
+
 ![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/10.png)
-![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/12.png)
+![](https://www.dropbox.com/s/capofjqnrp31mp2/screenshot1.png)
 <br/>
 Depending on if the user has made an account or not they will be prompted with the create account screen or login screen.
 <br/>
