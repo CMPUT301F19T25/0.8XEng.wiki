@@ -9,8 +9,8 @@ Profile:
 * US 03.01.01 - Screen allows users to login with a unique username.
 * US 03.01.01 - Screen allows users to create an account.
 ### New Emotion and Edit Emotion Screen
-<a href="url"><img src="https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/part4/edit.png" align="center" width="350" ></a>
-<a href="url"><img src="https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/part4/create_event.png" align="center" width="350" ></a>
+<a href="url"><img src="https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/part4/view_event_new.png" align="center" width="350" ></a>
+<a href="url"><img src="https://github.com/CMPUT301F19T25/0.8XEng/blob/master/mockups/part4/create_event_new.png" align="center" width="350" ></a>
 <br/>
 The new emotion screen allows the user add all of the necessary details for a new emotion. Clicking the photo, or location button sends the user to map or camera screen. Clicking add button adds the emotion to the main list of emotions. If the user is editing or viewing the details of previous emotions all of the fields will be pre-populated, and the user can delete the emotion. The navigation bar at the bottom allows the user to move between major activities in the app profile page, mood history, new emotion, map and friend requests.
 <br/>
