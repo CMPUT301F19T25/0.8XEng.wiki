@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/uml_diagram/diagram.png?raw=true)
+![](https://github.com/CMPUT301F19T25/0.8XEng/blob/master/uml_diagram/diagram_part3.png)
